@@ -1,0 +1,14 @@
+/* Copy ALL the CSS from the styles variable in the code */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #6366f1;
+  
+  /* ... continue with all CSS from the styles variable */
+}
+
+/* ... paste the rest of the CSS here */
